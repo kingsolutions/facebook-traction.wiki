@@ -1,1 +1,1 @@
-Welcome to the facebook-traction wiki!
+Welcome to the social media traction wiki!
